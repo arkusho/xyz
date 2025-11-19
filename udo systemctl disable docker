@@ -1,0 +1,23 @@
+[0;1;32m●[0m docker.service - Docker Application Container Engine
+     Loaded: loaded (]8;;file://arkush/usr/lib/systemd/system/docker.service\/usr/lib/systemd/system/docker.service]8;;\; [0;1;38:5:185mdisabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Tue 2025-11-18 09:12:11 IST; 22h ago
+ Invocation: 88bc9c0af00f4e25a6035aab93f50859
+TriggeredBy: [0;1;32m●[0m docker.socket
+       Docs: ]8;;https://docs.docker.com\https://docs.docker.com]8;;\
+   Main PID: 94359 (dockerd)
+      Tasks: 15
+     Memory: 54.2M (peak: 181.4M, swap: 6.2M, swap peak: 7.6M)
+        CPU: 10.310s
+     CGroup: /system.slice/docker.service
+             └─[0;38;5;245m94359 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock[0m
+
+Nov 18 09:12:03 arkush dockerd[94359]: time="2025-11-18T09:12:03.799863893+05:30" level=info msg="Restoring containers: start."
+Nov 18 09:12:04 arkush dockerd[94359]: time="2025-11-18T09:12:04.001110124+05:30" level=info msg="Deleting nftables IPv4 rules" error="exit status 1"
+Nov 18 09:12:04 arkush dockerd[94359]: time="2025-11-18T09:12:04.041308814+05:30" level=info msg="Deleting nftables IPv6 rules" error="exit status 1"
+Nov 18 09:12:05 arkush dockerd[94359]: time="2025-11-18T09:12:05.992554469+05:30" level=info msg="Loading containers: done."
+Nov 18 09:12:06 arkush dockerd[94359]: time="2025-11-18T09:12:06.597785914+05:30" level=info msg="Docker daemon" commit=198b5e3 containerd-snapshotter=false storage-driver=overlay2 version=29.0.1
+Nov 18 09:12:06 arkush dockerd[94359]: time="2025-11-18T09:12:06.617050259+05:30" level=info msg="Initializing buildkit"
+Nov 18 09:12:11 arkush dockerd[94359]: time="2025-11-18T09:12:11.169223631+05:30" level=info msg="Completed buildkit initialization"
+Nov 18 09:12:11 arkush dockerd[94359]: time="2025-11-18T09:12:11.211156832+05:30" level=info msg="Daemon has completed initialization"
+Nov 18 09:12:11 arkush dockerd[94359]: time="2025-11-18T09:12:11.211300463+05:30" level=info msg="API listen on /run/docker.sock"
+Nov 18 09:12:11 arkush systemd[1]: Started docker.service - Docker Application Container Engine.
